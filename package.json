@@ -1,0 +1,25 @@
+{
+  "name": "test_pr",
+  "version": "1.0.0",
+  "description": "Simple Todo API",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "test": "node -e \"console.log('No tests specified')\""
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/rudra827/Testing.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "bugs": {
+    "url": "https://github.com/rudra827/Testing/issues"
+  },
+  "homepage": "https://github.com/rudra827/Testing#readme",
+  "dependencies": {
+    "express": "^5.2.1"
+  }
+}
